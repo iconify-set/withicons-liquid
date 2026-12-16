@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsLiquid: string
 {
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:a-arrow-down */
+    case AArrowDown = 'withicons-liquid:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:a-arrow-up */
+    case AArrowUp = 'withicons-liquid:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:a-large-small */
     case ALargeSmall = 'withicons-liquid:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:abacus */
+    case Abacus = 'withicons-liquid:abacus';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:accessibility */
     case Accessibility = 'withicons-liquid:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:alarm-clock-off */
     case AlarmClockOff = 'withicons-liquid:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-liquid:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:alert-circle */
     case AlertCircle = 'withicons-liquid:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:angry */
     case Angry = 'withicons-liquid:angry';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:ant */
+    case Ant = 'withicons-liquid:ant';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:aperture */
     case Aperture = 'withicons-liquid:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:armchair */
     case Armchair = 'withicons-liquid:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:arrow-big-down */
+    case ArrowBigDown = 'withicons-liquid:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:arrow-big-left */
+    case ArrowBigLeft = 'withicons-liquid:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:arrow-big-right */
+    case ArrowBigRight = 'withicons-liquid:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:arrow-big-up */
     case ArrowBigUp = 'withicons-liquid:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-liquid:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:arrow-down-up */
+    case ArrowDownUp = 'withicons-liquid:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:arrow-left */
     case ArrowLeft = 'withicons-liquid:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:arrow-right */
     case ArrowRight = 'withicons-liquid:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:arrow-right-left */
+    case ArrowRightLeft = 'withicons-liquid:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-liquid:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-liquid:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:avocado */
+    case Avocado = 'withicons-liquid:avocado';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:award */
     case Award = 'withicons-liquid:award';
 
@@ -298,14 +331,26 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-liquid:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:badge-help */
+    case BadgeHelp = 'withicons-liquid:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:badge-info */
     case BadgeInfo = 'withicons-liquid:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:badge-minus */
+    case BadgeMinus = 'withicons-liquid:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:badge-percent */
     case BadgePercent = 'withicons-liquid:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:badge-plus */
+    case BadgePlus = 'withicons-liquid:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:badge-x */
     case BadgeX = 'withicons-liquid:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:baggage-claim */
+    case BaggageClaim = 'withicons-liquid:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:baguette */
     case Baguette = 'withicons-liquid:baguette';
@@ -327,6 +372,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:banknote */
     case Banknote = 'withicons-liquid:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-liquid:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:barcode */
     case Barcode = 'withicons-liquid:barcode';
@@ -363,6 +411,12 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:bed */
     case Bed = 'withicons-liquid:bed';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:bed-double */
+    case BedDouble = 'withicons-liquid:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:bed-single */
+    case BedSingle = 'withicons-liquid:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:bee */
     case Bee = 'withicons-liquid:bee';
@@ -412,11 +466,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:black-cat */
     case BlackCat = 'withicons-liquid:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:blinds */
+    case Blinds = 'withicons-liquid:blinds';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:blocks */
     case Blocks = 'withicons-liquid:blocks';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:bluetooth */
     case Bluetooth = 'withicons-liquid:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:bluetooth-connected */
+    case BluetoothConnected = 'withicons-liquid:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:bluetooth-off */
     case BluetoothOff = 'withicons-liquid:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:book */
     case Book = 'withicons-liquid:book';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:book-heart */
+    case BookHeart = 'withicons-liquid:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:book-marked */
     case BookMarked = 'withicons-liquid:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:boxes */
     case Boxes = 'withicons-liquid:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:boxing-glove */
+    case BoxingGlove = 'withicons-liquid:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:braces */
     case Braces = 'withicons-liquid:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:briefcase-medical */
     case BriefcaseMedical = 'withicons-liquid:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:bring-to-front */
+    case BringToFront = 'withicons-liquid:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:broom */
     case Broom = 'withicons-liquid:broom';
@@ -517,11 +586,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cable */
     case Cable = 'withicons-liquid:cable';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cable-car */
+    case CableCar = 'withicons-liquid:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cactus */
     case Cactus = 'withicons-liquid:cactus';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cake */
     case Cake = 'withicons-liquid:cake';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cake-slice */
+    case CakeSlice = 'withicons-liquid:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:calculator */
     case Calculator = 'withicons-liquid:calculator';
@@ -535,8 +610,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:calendar-clock */
     case CalendarClock = 'withicons-liquid:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:calendar-cog */
+    case CalendarCog = 'withicons-liquid:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:calendar-dates */
+    case CalendarDates = 'withicons-liquid:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:calendar-days */
     case CalendarDays = 'withicons-liquid:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:calendar-fold */
+    case CalendarFold = 'withicons-liquid:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:calendar-heart */
     case CalendarHeart = 'withicons-liquid:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:camera-off */
     case CameraOff = 'withicons-liquid:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:camera-plus */
+    case CameraPlus = 'withicons-liquid:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:candy */
     case Candy = 'withicons-liquid:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:car-front */
     case CarFront = 'withicons-liquid:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:caravan */
+    case Caravan = 'withicons-liquid:caravan';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:carrot */
     case Carrot = 'withicons-liquid:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cash-register */
     case CashRegister = 'withicons-liquid:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cassette-tape */
+    case CassetteTape = 'withicons-liquid:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cast */
     case Cast = 'withicons-liquid:cast';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:castle */
+    case Castle = 'withicons-liquid:castle';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cat */
     case Cat = 'withicons-liquid:cat';
@@ -634,6 +730,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-liquid:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-bubble */
+    case ChartBubble = 'withicons-liquid:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-candlestick */
     case ChartCandlestick = 'withicons-liquid:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-gantt */
     case ChartGantt = 'withicons-liquid:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-histogram */
+    case ChartHistogram = 'withicons-liquid:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-line */
     case ChartLine = 'withicons-liquid:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-pie */
     case ChartPie = 'withicons-liquid:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-radar */
+    case ChartRadar = 'withicons-liquid:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-scatter */
     case ChartScatter = 'withicons-liquid:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-spline */
     case ChartSpline = 'withicons-liquid:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-treemap */
+    case ChartTreemap = 'withicons-liquid:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chart-waterfall */
+    case ChartWaterfall = 'withicons-liquid:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:check */
     case Check = 'withicons-liquid:check';
@@ -717,6 +828,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chevrons-up-down */
     case ChevronsUpDown = 'withicons-liquid:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chili */
+    case Chili = 'withicons-liquid:chili';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:chinese-knot */
     case ChineseKnot = 'withicons-liquid:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:clock-check */
     case ClockCheck = 'withicons-liquid:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:clock-plus */
+    case ClockPlus = 'withicons-liquid:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:close */
     case Close = 'withicons-liquid:close';
 
@@ -853,8 +970,14 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cloud-lightning */
     case CloudLightning = 'withicons-liquid:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cloud-lock */
+    case CloudLock = 'withicons-liquid:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cloud-moon */
     case CloudMoon = 'withicons-liquid:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-liquid:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cloud-off */
     case CloudOff = 'withicons-liquid:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:contact */
     case Contact = 'withicons-liquid:contact';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:contact-round */
+    case ContactRound = 'withicons-liquid:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:contactless */
     case Contactless = 'withicons-liquid:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:copy-check */
     case CopyCheck = 'withicons-liquid:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:copy-plus */
+    case CopyPlus = 'withicons-liquid:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:corner-down-left */
     case CornerDownLeft = 'withicons-liquid:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:corner-up-right */
     case CornerUpRight = 'withicons-liquid:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cow */
+    case Cow = 'withicons-liquid:cow';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:cpu */
     case Cpu = 'withicons-liquid:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:crown */
     case Crown = 'withicons-liquid:crown';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:crutch */
+    case Crutch = 'withicons-liquid:crutch';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:crystal-ball */
     case CrystalBall = 'withicons-liquid:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:dollar-sign */
     case DollarSign = 'withicons-liquid:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:dolphin */
+    case Dolphin = 'withicons-liquid:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:donut */
     case Donut = 'withicons-liquid:donut';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:door-closed */
     case DoorClosed = 'withicons-liquid:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:door-lock */
+    case DoorLock = 'withicons-liquid:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:door-open */
     case DoorOpen = 'withicons-liquid:door-open';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:download */
     case Download = 'withicons-liquid:download';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:drafting-compass */
+    case DraftingCompass = 'withicons-liquid:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:drag-handle */
     case DragHandle = 'withicons-liquid:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:droplet */
     case Droplet = 'withicons-liquid:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:droplet-off */
+    case DropletOff = 'withicons-liquid:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:droplets */
     case Droplets = 'withicons-liquid:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:egg */
     case Egg = 'withicons-liquid:egg';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:egg-fried */
+    case EggFried = 'withicons-liquid:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:elephant */
+    case Elephant = 'withicons-liquid:elephant';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:eraser */
     case Eraser = 'withicons-liquid:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:fence */
     case Fence = 'withicons-liquid:fence';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:ferris-wheel */
+    case FerrisWheel = 'withicons-liquid:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file */
     case File = 'withicons-liquid:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-audio */
     case FileAudio = 'withicons-liquid:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-badge */
+    case FileBadge = 'withicons-liquid:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-box */
+    case FileBox = 'withicons-liquid:file-box';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-chart */
     case FileChart = 'withicons-liquid:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-down */
     case FileDown = 'withicons-liquid:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-heart */
+    case FileHeart = 'withicons-liquid:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-image */
     case FileImage = 'withicons-liquid:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-json */
     case FileJson = 'withicons-liquid:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-key */
+    case FileKey = 'withicons-liquid:file-key';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-lock */
     case FileLock = 'withicons-liquid:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-question */
     case FileQuestion = 'withicons-liquid:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-scan */
+    case FileScan = 'withicons-liquid:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-search */
     case FileSearch = 'withicons-liquid:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-signature */
+    case FileSignature = 'withicons-liquid:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-spreadsheet */
     case FileSpreadsheet = 'withicons-liquid:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-symlink */
+    case FileSymlink = 'withicons-liquid:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-terminal */
+    case FileTerminal = 'withicons-liquid:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-text */
     case FileText = 'withicons-liquid:file-text';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-up */
     case FileUp = 'withicons-liquid:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-user */
+    case FileUser = 'withicons-liquid:file-user';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:file-video */
     case FileVideo = 'withicons-liquid:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:fingerprint */
     case Fingerprint = 'withicons-liquid:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:fire-extinguisher */
+    case FireExtinguisher = 'withicons-liquid:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:firecracker */
     case Firecracker = 'withicons-liquid:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:fish */
     case Fish = 'withicons-liquid:fish';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:fishing-rod */
+    case FishingRod = 'withicons-liquid:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:flag */
     case Flag = 'withicons-liquid:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:flask-conical */
     case FlaskConical = 'withicons-liquid:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:flask-round */
+    case FlaskRound = 'withicons-liquid:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:flip-horizontal */
     case FlipHorizontal = 'withicons-liquid:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:flower */
     case Flower = 'withicons-liquid:flower';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:flower-2 */
+    case Flower_2 = 'withicons-liquid:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder */
     case Folder = 'withicons-liquid:folder';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-archive */
+    case FolderArchive = 'withicons-liquid:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-check */
     case FolderCheck = 'withicons-liquid:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-closed */
+    case FolderClosed = 'withicons-liquid:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-code */
+    case FolderCode = 'withicons-liquid:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-cog */
+    case FolderCog = 'withicons-liquid:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-down */
     case FolderDown = 'withicons-liquid:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-git */
+    case FolderGit = 'withicons-liquid:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-heart */
+    case FolderHeart = 'withicons-liquid:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-input */
+    case FolderInput = 'withicons-liquid:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-kanban */
+    case FolderKanban = 'withicons-liquid:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-key */
+    case FolderKey = 'withicons-liquid:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-lock */
     case FolderLock = 'withicons-liquid:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-open */
     case FolderOpen = 'withicons-liquid:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-output */
+    case FolderOutput = 'withicons-liquid:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-pen */
+    case FolderPen = 'withicons-liquid:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-plus */
     case FolderPlus = 'withicons-liquid:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-search */
     case FolderSearch = 'withicons-liquid:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-sync */
+    case FolderSync = 'withicons-liquid:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:folder-tree */
     case FolderTree = 'withicons-liquid:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:footprints */
     case Footprints = 'withicons-liquid:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:forklift */
+    case Forklift = 'withicons-liquid:forklift';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:forward */
     case Forward = 'withicons-liquid:forward';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:french-fries */
+    case FrenchFries = 'withicons-liquid:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:frown */
     case Frown = 'withicons-liquid:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:git-branch-plus */
     case GitBranchPlus = 'withicons-liquid:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:git-cherry-pick */
+    case GitCherryPick = 'withicons-liquid:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:git-commit */
     case GitCommit = 'withicons-liquid:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:grid-2x2 */
     case Grid_2x2 = 'withicons-liquid:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:grid-3x3 */
+    case Grid_3x3 = 'withicons-liquid:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:grip-horizontal */
     case GripHorizontal = 'withicons-liquid:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:gulal */
     case Gulal = 'withicons-liquid:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:ham */
+    case Ham = 'withicons-liquid:ham';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hammer */
     case Hammer = 'withicons-liquid:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hand-coins */
     case HandCoins = 'withicons-liquid:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hand-grab */
+    case HandGrab = 'withicons-liquid:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hand-heart */
     case HandHeart = 'withicons-liquid:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hand-helping */
+    case HandHelping = 'withicons-liquid:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hand-metal */
+    case HandMetal = 'withicons-liquid:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hand-sanitizer */
+    case HandSanitizer = 'withicons-liquid:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:handshake */
     case Handshake = 'withicons-liquid:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:heading-3 */
     case Heading_3 = 'withicons-liquid:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:heading-4 */
+    case Heading_4 = 'withicons-liquid:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:headphones */
     case Headphones = 'withicons-liquid:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:history */
     case History = 'withicons-liquid:history';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hockey */
+    case Hockey = 'withicons-liquid:hockey';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:holi-splash */
     case HoliSplash = 'withicons-liquid:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hospital */
     case Hospital = 'withicons-liquid:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hospital-bed */
+    case HospitalBed = 'withicons-liquid:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hot-cocoa */
     case HotCocoa = 'withicons-liquid:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hot-dog */
+    case HotDog = 'withicons-liquid:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:hotel */
     case Hotel = 'withicons-liquid:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:ice-cream */
     case IceCream = 'withicons-liquid:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-liquid:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:id-card */
     case IdCard = 'withicons-liquid:id-card';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:image */
     case Image = 'withicons-liquid:image';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:image-down */
+    case ImageDown = 'withicons-liquid:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:image-minus */
+    case ImageMinus = 'withicons-liquid:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:image-off */
     case ImageOff = 'withicons-liquid:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:image-play */
+    case ImagePlay = 'withicons-liquid:image-play';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:image-plus */
     case ImagePlus = 'withicons-liquid:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:image-sparkles */
     case ImageSparkles = 'withicons-liquid:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:image-up */
+    case ImageUp = 'withicons-liquid:image-up';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:images */
     case Images = 'withicons-liquid:images';
@@ -1537,6 +1822,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:info-circle */
     case InfoCircle = 'withicons-liquid:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:iron */
+    case Iron = 'withicons-liquid:iron';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:italic */
     case Italic = 'withicons-liquid:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:kanban */
     case Kanban = 'withicons-liquid:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:kayak */
+    case Kayak = 'withicons-liquid:kayak';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:key */
     case Key = 'withicons-liquid:key';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:key-round */
     case KeyRound = 'withicons-liquid:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:key-square */
+    case KeySquare = 'withicons-liquid:key-square';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:keyboard */
     case Keyboard = 'withicons-liquid:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:keyboard-off */
+    case KeyboardOff = 'withicons-liquid:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:kite */
     case Kite = 'withicons-liquid:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:laddoo */
     case Laddoo = 'withicons-liquid:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:ladybug */
+    case Ladybug = 'withicons-liquid:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:lamp */
     case Lamp = 'withicons-liquid:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:lamp-ceiling */
+    case LampCeiling = 'withicons-liquid:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:lamp-desk */
     case LampDesk = 'withicons-liquid:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:lamp-floor */
+    case LampFloor = 'withicons-liquid:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:landmark */
     case Landmark = 'withicons-liquid:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:layout-list */
     case LayoutList = 'withicons-liquid:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-liquid:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:layout-template */
     case LayoutTemplate = 'withicons-liquid:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:leaf */
     case Leaf = 'withicons-liquid:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:leafy-green */
+    case LeafyGreen = 'withicons-liquid:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:library */
     case Library = 'withicons-liquid:library';
@@ -1623,6 +1935,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:lightbulb-off */
     case LightbulbOff = 'withicons-liquid:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:lighthouse */
+    case Lighthouse = 'withicons-liquid:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:link */
     case Link = 'withicons-liquid:link';
@@ -1639,6 +1954,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:list-checks */
     case ListChecks = 'withicons-liquid:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:list-collapse */
+    case ListCollapse = 'withicons-liquid:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:list-filter */
     case ListFilter = 'withicons-liquid:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:list-plus */
     case ListPlus = 'withicons-liquid:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:list-start */
+    case ListStart = 'withicons-liquid:list-start';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:list-todo */
     case ListTodo = 'withicons-liquid:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:list-tree */
     case ListTree = 'withicons-liquid:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:list-video */
+    case ListVideo = 'withicons-liquid:list-video';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:list-x */
     case ListX = 'withicons-liquid:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:loader-circle */
     case LoaderCircle = 'withicons-liquid:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-liquid:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:locate-fixed */
     case LocateFixed = 'withicons-liquid:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:lunar-drum */
     case LunarDrum = 'withicons-liquid:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:lungs */
+    case Lungs = 'withicons-liquid:lungs';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:magnet */
     case Magnet = 'withicons-liquid:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:map-pin-check */
     case MapPinCheck = 'withicons-liquid:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:map-pin-house */
+    case MapPinHouse = 'withicons-liquid:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:map-pin-off */
     case MapPinOff = 'withicons-liquid:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:map-pin-plus */
     case MapPinPlus = 'withicons-liquid:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:map-pinned */
+    case MapPinned = 'withicons-liquid:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:marigold */
     case Marigold = 'withicons-liquid:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:megaphone */
     case Megaphone = 'withicons-liquid:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:megaphone-off */
+    case MegaphoneOff = 'withicons-liquid:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:meh */
     case Meh = 'withicons-liquid:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-circle-more */
     case MessageCircleMore = 'withicons-liquid:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-circle-off */
+    case MessageCircleOff = 'withicons-liquid:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-circle-plus */
     case MessageCirclePlus = 'withicons-liquid:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-circle-question */
     case MessageCircleQuestion = 'withicons-liquid:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-circle-reply */
+    case MessageCircleReply = 'withicons-liquid:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-circle-warning */
+    case MessageCircleWarning = 'withicons-liquid:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-circle-x */
+    case MessageCircleX = 'withicons-liquid:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-square */
     case MessageSquare = 'withicons-liquid:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-square-dot */
     case MessageSquareDot = 'withicons-liquid:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-square-heart */
+    case MessageSquareHeart = 'withicons-liquid:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-square-more */
+    case MessageSquareMore = 'withicons-liquid:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-square-plus */
     case MessageSquarePlus = 'withicons-liquid:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-square-quote */
+    case MessageSquareQuote = 'withicons-liquid:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:message-square-text */
     case MessageSquareText = 'withicons-liquid:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:messages */
     case Messages = 'withicons-liquid:messages';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:messages-square */
+    case MessagesSquare = 'withicons-liquid:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:mic-2 */
+    case Mic_2 = 'withicons-liquid:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:mic-vocal */
     case MicVocal = 'withicons-liquid:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:monitor */
     case Monitor = 'withicons-liquid:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:monitor-check */
+    case MonitorCheck = 'withicons-liquid:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:monitor-off */
     case MonitorOff = 'withicons-liquid:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:monitor-play */
+    case MonitorPlay = 'withicons-liquid:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:monitor-smartphone */
     case MonitorSmartphone = 'withicons-liquid:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:monitor-speaker */
+    case MonitorSpeaker = 'withicons-liquid:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:moon */
     case Moon = 'withicons-liquid:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:move */
     case Move = 'withicons-liquid:move';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:move-diagonal */
+    case MoveDiagonal = 'withicons-liquid:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:mushroom */
     case Mushroom = 'withicons-liquid:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:music-note */
     case MusicNote = 'withicons-liquid:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:music-off */
+    case MusicOff = 'withicons-liquid:music-off';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:navigation */
     case Navigation = 'withicons-liquid:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:octagon-x */
     case OctagonX = 'withicons-liquid:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:octopus */
+    case Octopus = 'withicons-liquid:octopus';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:oven */
     case Oven = 'withicons-liquid:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:package-plus */
     case PackagePlus = 'withicons-liquid:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:package-search */
+    case PackageSearch = 'withicons-liquid:package-search';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:package-x */
     case PackageX = 'withicons-liquid:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:panel-bottom */
     case PanelBottom = 'withicons-liquid:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:panel-left */
+    case PanelLeft = 'withicons-liquid:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:panel-left-close */
     case PanelLeftClose = 'withicons-liquid:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:paw-print */
     case PawPrint = 'withicons-liquid:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:peach */
+    case Peach = 'withicons-liquid:peach';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:peacock-feather */
     case PeacockFeather = 'withicons-liquid:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:pear */
+    case Pear = 'withicons-liquid:pear';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:pen-line */
     case PenLine = 'withicons-liquid:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:pencil */
     case Pencil = 'withicons-liquid:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:pencil-off */
+    case PencilOff = 'withicons-liquid:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:pencil-ruler */
     case PencilRuler = 'withicons-liquid:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:percent */
     case Percent = 'withicons-liquid:percent';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:person-cycling */
+    case PersonCycling = 'withicons-liquid:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:person-dancing */
+    case PersonDancing = 'withicons-liquid:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:person-running */
     case PersonRunning = 'withicons-liquid:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:person-swimming */
     case PersonSwimming = 'withicons-liquid:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:person-walking */
+    case PersonWalking = 'withicons-liquid:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:phone */
     case Phone = 'withicons-liquid:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:phone-outgoing */
     case PhoneOutgoing = 'withicons-liquid:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:phone-plus */
+    case PhonePlus = 'withicons-liquid:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:piano */
     case Piano = 'withicons-liquid:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:pin-off */
     case PinOff = 'withicons-liquid:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:pinata */
+    case Pinata = 'withicons-liquid:pinata';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:pipette */
     case Pipette = 'withicons-liquid:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:plum-blossom */
     case PlumBlossom = 'withicons-liquid:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:plumbob */
+    case Plumbob = 'withicons-liquid:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:plus */
     case Plus = 'withicons-liquid:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:popcorn */
     case Popcorn = 'withicons-liquid:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:postcard */
+    case Postcard = 'withicons-liquid:postcard';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:potted-plant */
     case PottedPlant = 'withicons-liquid:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:presentation */
     case Presentation = 'withicons-liquid:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:pretzel */
+    case Pretzel = 'withicons-liquid:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:printer */
     case Printer = 'withicons-liquid:printer';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:printer-check */
+    case PrinterCheck = 'withicons-liquid:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:projector */
     case Projector = 'withicons-liquid:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:rangoli-pattern */
     case RangoliPattern = 'withicons-liquid:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:rat */
+    case Rat = 'withicons-liquid:rat';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:receipt */
     case Receipt = 'withicons-liquid:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:redo */
     case Redo = 'withicons-liquid:redo';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:redo-2 */
+    case Redo_2 = 'withicons-liquid:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:refresh */
     case Refresh = 'withicons-liquid:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:rocket */
     case Rocket = 'withicons-liquid:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:roller-coaster */
+    case RollerCoaster = 'withicons-liquid:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:rolling-pin */
     case RollingPin = 'withicons-liquid:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:rose-bouquet */
     case RoseBouquet = 'withicons-liquid:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:rotate-3d */
+    case Rotate_3d = 'withicons-liquid:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:rotate-ccw */
     case RotateCcw = 'withicons-liquid:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:rss */
     case Rss = 'withicons-liquid:rss';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:rugby */
+    case Rugby = 'withicons-liquid:rugby';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:ruler */
     case Ruler = 'withicons-liquid:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:scan-face */
     case ScanFace = 'withicons-liquid:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:scan-line */
+    case ScanLine = 'withicons-liquid:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:scan-qr-code */
+    case ScanQrCode = 'withicons-liquid:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:scan-search */
     case ScanSearch = 'withicons-liquid:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:screen-share */
     case ScreenShare = 'withicons-liquid:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:screen-share-off */
+    case ScreenShareOff = 'withicons-liquid:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:screwdriver */
     case Screwdriver = 'withicons-liquid:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:send-horizontal */
     case SendHorizontal = 'withicons-liquid:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:send-to-back */
+    case SendToBack = 'withicons-liquid:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:server */
     case Server = 'withicons-liquid:server';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:server-cog */
     case ServerCog = 'withicons-liquid:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:server-crash */
+    case ServerCrash = 'withicons-liquid:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:server-off */
     case ServerOff = 'withicons-liquid:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shield-alert */
     case ShieldAlert = 'withicons-liquid:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shield-ban */
+    case ShieldBan = 'withicons-liquid:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shield-check */
     case ShieldCheck = 'withicons-liquid:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-liquid:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shield-half */
     case ShieldHalf = 'withicons-liquid:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shirt */
     case Shirt = 'withicons-liquid:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shoe */
+    case Shoe = 'withicons-liquid:shoe';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shopping-bag */
     case ShoppingBag = 'withicons-liquid:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-liquid:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shopping-cart-x */
+    case ShoppingCartX = 'withicons-liquid:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shovel */
     case Shovel = 'withicons-liquid:shovel';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shower-head */
     case ShowerHead = 'withicons-liquid:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shrimp */
+    case Shrimp = 'withicons-liquid:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:shuffle */
     case Shuffle = 'withicons-liquid:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:signal */
     case Signal = 'withicons-liquid:signal';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:signal-high */
+    case SignalHigh = 'withicons-liquid:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:signal-zero */
+    case SignalZero = 'withicons-liquid:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:signature */
     case Signature = 'withicons-liquid:signature';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:signpost */
     case Signpost = 'withicons-liquid:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:sim-card */
+    case SimCard = 'withicons-liquid:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:siren */
     case Siren = 'withicons-liquid:siren';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:skateboard */
+    case Skateboard = 'withicons-liquid:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:skip-back */
     case SkipBack = 'withicons-liquid:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:sliders */
     case Sliders = 'withicons-liquid:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-liquid:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:smartphone */
     case Smartphone = 'withicons-liquid:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:smartphone-charging */
     case SmartphoneCharging = 'withicons-liquid:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:smartphone-lock */
+    case SmartphoneLock = 'withicons-liquid:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:smartphone-message */
     case SmartphoneMessage = 'withicons-liquid:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:smile-plus */
     case SmilePlus = 'withicons-liquid:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:snail */
+    case Snail = 'withicons-liquid:snail';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:snake */
+    case Snake = 'withicons-liquid:snake';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:snow-globe */
     case SnowGlobe = 'withicons-liquid:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:snowboard */
+    case Snowboard = 'withicons-liquid:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:snowflake */
     case Snowflake = 'withicons-liquid:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:split */
     case Split = 'withicons-liquid:split';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:spray-can */
+    case SprayCan = 'withicons-liquid:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:sprout */
     case Sprout = 'withicons-liquid:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:square-minus */
     case SquareMinus = 'withicons-liquid:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:square-play */
+    case SquarePlay = 'withicons-liquid:square-play';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:square-plus */
     case SquarePlus = 'withicons-liquid:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-liquid:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:square-terminal */
     case SquareTerminal = 'withicons-liquid:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:square-x */
     case SquareX = 'withicons-liquid:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:squirrel */
+    case Squirrel = 'withicons-liquid:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:stamp */
     case Stamp = 'withicons-liquid:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:sun-moon */
     case SunMoon = 'withicons-liquid:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:sun-snow */
+    case SunSnow = 'withicons-liquid:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:sunrise */
     case Sunrise = 'withicons-liquid:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:superscript */
     case Superscript = 'withicons-liquid:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:surfboard */
+    case Surfboard = 'withicons-liquid:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:surprised */
     case Surprised = 'withicons-liquid:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:tablet */
     case Tablet = 'withicons-liquid:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:tablet-smartphone */
+    case TabletSmartphone = 'withicons-liquid:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:taco */
+    case Taco = 'withicons-liquid:taco';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:tag */
     case Tag = 'withicons-liquid:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:text-cursor-input */
     case TextCursorInput = 'withicons-liquid:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:text-quote */
+    case TextQuote = 'withicons-liquid:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:text-search */
     case TextSearch = 'withicons-liquid:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:ticket */
     case Ticket = 'withicons-liquid:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:ticket-check */
+    case TicketCheck = 'withicons-liquid:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:ticket-percent */
     case TicketPercent = 'withicons-liquid:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:tickets-plane */
+    case TicketsPlane = 'withicons-liquid:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:timer */
     case Timer = 'withicons-liquid:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:timer-reset */
     case TimerReset = 'withicons-liquid:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:toaster */
+    case Toaster = 'withicons-liquid:toaster';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:toggle */
     case Toggle = 'withicons-liquid:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:toggle-right */
+    case ToggleRight = 'withicons-liquid:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:toilet */
     case Toilet = 'withicons-liquid:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:tornado */
     case Tornado = 'withicons-liquid:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:tractor */
+    case Tractor = 'withicons-liquid:tractor';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:traffic-cone */
     case TrafficCone = 'withicons-liquid:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:train */
     case Train = 'withicons-liquid:train';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:tram-front */
+    case TramFront = 'withicons-liquid:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:trash */
     case Trash = 'withicons-liquid:trash';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:trash-2 */
     case Trash_2 = 'withicons-liquid:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:trash-x */
+    case TrashX = 'withicons-liquid:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:tree-deciduous */
     case TreeDeciduous = 'withicons-liquid:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:trending-up */
     case TrendingUp = 'withicons-liquid:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:trending-up-down */
+    case TrendingUpDown = 'withicons-liquid:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:triangle */
     case Triangle = 'withicons-liquid:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:truck */
     case Truck = 'withicons-liquid:truck';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:trumpet */
+    case Trumpet = 'withicons-liquid:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:turtle */
     case Turtle = 'withicons-liquid:turtle';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:tv */
     case Tv = 'withicons-liquid:tv';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:tv-minimal */
+    case TvMinimal = 'withicons-liquid:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:type */
     case Type = 'withicons-liquid:type';
@@ -2800,11 +3355,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:umbrella */
     case Umbrella = 'withicons-liquid:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:umbrella-off */
+    case UmbrellaOff = 'withicons-liquid:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:underline */
     case Underline = 'withicons-liquid:underline';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:undo */
     case Undo = 'withicons-liquid:undo';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:undo-2 */
+    case Undo_2 = 'withicons-liquid:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:ungroup */
     case Ungroup = 'withicons-liquid:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:user-heart */
     case UserHeart = 'withicons-liquid:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:user-key */
+    case UserKey = 'withicons-liquid:user-key';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:user-lock */
     case UserLock = 'withicons-liquid:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:user-round */
     case UserRound = 'withicons-liquid:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:user-round-check */
+    case UserRoundCheck = 'withicons-liquid:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:user-round-plus */
+    case UserRoundPlus = 'withicons-liquid:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:user-search */
     case UserSearch = 'withicons-liquid:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:users-round */
     case UsersRound = 'withicons-liquid:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:users-x */
+    case UsersX = 'withicons-liquid:users-x';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:utensils */
     case Utensils = 'withicons-liquid:utensils';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:utensils-crossed */
     case UtensilsCrossed = 'withicons-liquid:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:vacuum */
+    case Vacuum = 'withicons-liquid:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:variable */
     case Variable = 'withicons-liquid:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:video-plus */
     case VideoPlus = 'withicons-liquid:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:violin */
+    case Violin = 'withicons-liquid:violin';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:virus */
     case Virus = 'withicons-liquid:virus';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:voicemail */
     case Voicemail = 'withicons-liquid:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:volcano */
+    case Volcano = 'withicons-liquid:volcano';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:volleyball */
     case Volleyball = 'withicons-liquid:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:vr-headset */
     case VrHeadset = 'withicons-liquid:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:walkie-talkie */
+    case WalkieTalkie = 'withicons-liquid:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:wallet */
     case Wallet = 'withicons-liquid:wallet';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:wallet-cards */
     case WalletCards = 'withicons-liquid:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:wallet-minimal */
+    case WalletMinimal = 'withicons-liquid:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:wand */
     case Wand = 'withicons-liquid:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:water-balloon */
     case WaterBalloon = 'withicons-liquid:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:watermelon */
+    case Watermelon = 'withicons-liquid:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:waves */
     case Waves = 'withicons-liquid:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsLiquid: string
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:weight */
     case Weight = 'withicons-liquid:weight';
 
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:whale */
+    case Whale = 'withicons-liquid:whale';
+
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:wheat */
     case Wheat = 'withicons-liquid:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:whistle */
+    case Whistle = 'withicons-liquid:whistle';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:wifi */
     case Wifi = 'withicons-liquid:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsLiquid: string
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:workflow */
     case Workflow = 'withicons-liquid:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:worm */
+    case Worm = 'withicons-liquid:worm';
 
     /** @see https://icones.js.org/collection/withicons-liquid?icon=withicons-liquid:worried */
     case Worried = 'withicons-liquid:worried';
